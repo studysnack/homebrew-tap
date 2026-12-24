@@ -2,7 +2,7 @@ class Bowltop < Formula
   desc "Terminal aquarium where your running programs swim as fish"
   homepage "https://github.com/studysnack/bowltop"
   url "https://github.com/studysnack/bowltop/releases/download/v0.1.0/bowltop-0.1.0.tar.gz"
-  sha256 "7c9ac4b9d2c7835b7ca358b55056f47ba31b126fc54974f5c33fca185c0520df"
+  sha256 "5892c5ec618ed84d738efd66cb167475888426344859ce3860c73c54fbe0d855"
   license "MIT"
 
   depends_on "python@3.15"
